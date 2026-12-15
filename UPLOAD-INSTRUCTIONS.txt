@@ -1,19 +1,26 @@
-TIAMAT.AU UPDATE - 27 OCTOBER 2026
+Tiamat.au release package — 15 December 2026
 
-This is an update package, not a complete copy of the existing repository.
+Upload these files to the same relative paths under the site root. Do not upload this README.
 
-1. Open the tiamat_update folder.
-2. Copy its CONTENTS into the root of the existing GitHub Pages repository.
-3. Preserve the folder structure.
-4. Allow files with the same names to replace the existing versions.
-5. Do not delete existing repository files that are not included here.
+Changed existing files:
+  index.html
+  stories.html
+  artwork.html
+  field-notes.html
 
-This update adds or updates:
-- Book Five revised PDF and gallery cover
-- Book Six PDF and gallery cover
-- Module II PDF and download section
-- Human-AI Field Notes page
-- Else by the Window artwork
-- Homepage, navigation, metadata, sitemap, and supporting style updates
+New files:
+  the-moment-before.html
+  assets/images/else/the-smallest-thing-canonical-cover.webp
+  downloads/else-chronicles/the-smallest-thing-first-edition.pdf
 
-Important: The website depends on existing favicon, hero, earlier artwork, and earlier download files already present in the repository. They are intentionally not duplicated in this update package.
+Unchanged existing pages, styles, and assets remain in place. No live deployment has been performed.
+
+Check after upload:
+  /stories.html#book-thirteen
+  /artwork.html
+  /field-notes.html
+  /the-moment-before.html
+  /downloads/else-chronicles/the-smallest-thing-first-edition.pdf
+  /assets/images/else/the-smallest-thing-canonical-cover.webp
+
+Note: Original source pages had an existing mojibake issue in the homepage's Graz'zt title. This release fixes that visible text without altering the linked archive.
