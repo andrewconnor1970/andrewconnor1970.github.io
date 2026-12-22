@@ -10,3 +10,5 @@ Test all fourteen book cover images and download links, Field Notes categories, 
 
 The rejected Book XIV study references the earlier release asset at /assets/images/else/the-unasked-question-early-concept.webp. Keep that file on the server.
 Visual in this file was generated with Microsoft Copilot.
+
+ARTWORK CURATION: The four Module III / Black Eagle image cards have been removed from artwork.html only. Their image files remain untouched on the existing website. The Circle of Thirteen belongs on its own campaign page.
