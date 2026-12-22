@@ -1,9 +1,0 @@
-TIAMAT.AU ANALYTICS-ENABLED RELEASE
-===================================
-
-Upload the CONTENTS of this folder to the repository root, preserving assets/images/else. Replace matching files. Existing downloads and unrelated assets remain in place.
-
-Cloudflare Web Analytics token installed: 86f7b7416e7043fb9b7ce2be0947e044
-The beacon is installed on all eight HTML pages, including 404.html.
-
-After publication, open Cloudflare Web Analytics and confirm that tiamat.au begins reporting.

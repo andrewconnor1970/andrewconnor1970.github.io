@@ -1,8 +1,0 @@
-TIAMAT FAVICON + QUEEN'S REIGN ANIMATION UPDATE v1.6
-
-1. Replace queens-reign.html in the website root.
-2. Upload favicon.ico to the website root.
-3. Merge assets/images into the existing assets/images folder.
-4. Follow FAVICON-HEAD-LINES.txt to add the favicon references to each HTML page.
-5. No style.css change is required.
-6. Test the Queen's Reign page, its two email buttons, and the browser-tab icon locally before uploading.
