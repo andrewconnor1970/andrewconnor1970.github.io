@@ -2,19 +2,19 @@
 <ns0:urlset xmlns:ns0="http://www.sitemaps.org/schemas/sitemap/0.9">
   <ns0:url>
     <ns0:loc>https://tiamat.au/</ns0:loc>
-    <ns0:lastmod>2026-12-22</ns0:lastmod>
+    <ns0:lastmod>2026-11-24</ns0:lastmod>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://tiamat.au/stories.html</ns0:loc>
-    <ns0:lastmod>2026-12-22</ns0:lastmod>
+    <ns0:lastmod>2026-11-24</ns0:lastmod>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://tiamat.au/artwork.html</ns0:loc>
-    <ns0:lastmod>2026-12-22</ns0:lastmod>
+    <ns0:lastmod>2026-11-24</ns0:lastmod>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://tiamat.au/black-eagle.html</ns0:loc>
-    <ns0:lastmod>2026-12-22</ns0:lastmod>
+    <ns0:lastmod>2026-11-24</ns0:lastmod>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://tiamat.au/queens-reign.html</ns0:loc>
@@ -26,7 +26,7 @@
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://tiamat.au/field-notes.html</ns0:loc>
-    <ns0:lastmod>2026-12-22</ns0:lastmod>
+    <ns0:lastmod>2026-11-24</ns0:lastmod>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://tiamat.au/reflections.html</ns0:loc>
@@ -41,27 +41,23 @@
     <ns0:lastmod>2026-11-24</ns0:lastmod>
   </ns0:url>
   <ns0:url>
-    <ns0:loc>https://tiamat.au/tesseract-ai.html</ns0:loc>
-    <ns0:lastmod>2026-12-15</ns0:lastmod>
+    <ns0:loc>https://tiamat.au/how-we-work.html</ns0:loc>
+    <ns0:lastmod>2026-12-22</ns0:lastmod>
   </ns0:url>
   <ns0:url>
-    <ns0:loc>https://tiamat.au/the-moment-before.html</ns0:loc>
-    <ns0:lastmod>2026-12-15</ns0:lastmod>
+    <ns0:loc>https://tiamat.au/tesseract-journal.html</ns0:loc>
+    <ns0:lastmod>2026-12-22</ns0:lastmod>
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://tiamat.au/continuity-without-ownership.html</ns0:loc>
     <ns0:lastmod>2026-12-22</ns0:lastmod>
   </ns0:url>
   <ns0:url>
-    <ns0:loc>https://tiamat.au/how-we-work.html</ns0:loc>
+    <ns0:loc>https://tiamat.au/the-moment-before.html</ns0:loc>
     <ns0:lastmod>2026-12-22</ns0:lastmod>
   </ns0:url>
   <ns0:url>
-    <ns0:loc>https://tiamat.au/else-library.html</ns0:loc>
-    <ns0:lastmod>2026-12-22</ns0:lastmod>
-  </ns0:url>
-  <ns0:url>
-    <ns0:loc>https://tiamat.au/tesseract-journal.html</ns0:loc>
+    <ns0:loc>https://tiamat.au/tesseract-ai.html</ns0:loc>
     <ns0:lastmod>2026-12-22</ns0:lastmod>
   </ns0:url>
 </ns0:urlset>
