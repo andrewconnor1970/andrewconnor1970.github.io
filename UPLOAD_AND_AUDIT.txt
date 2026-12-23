@@ -1,0 +1,11 @@
+TIAMAT.AU - DATE / CSS / METADATA AUDIT, 22 DECEMBER 2026
+
+Replace matching root HTML, style.css, year-end.css and sitemap.xml with these files, retaining all other assets and downloads. The old dnd-armageddon.html is intentionally a redirect; its destination remains dnd-research/dnd-armageddon.html. No PDFs or images included.
+
+Dates: How We Work and Tesseract Journal receive 22 Dec 2026 closing signoffs; Continuity Without Ownership receives its existing 22 Dec date repeated at the bottom. Tesseract AI retains its original 2 Dec 2026 date and 25 Nov origin. The Moment Before remains 15 Dec, Continuity Is More Than Memory 27 Oct, and The House We Built 6 Oct. No date added to navigation/index pages.
+
+CSS: KEEP style.css and year-end.css. REMOVE candidates style-additions.css, style-additions-v1.5.css and tiamat-home-fix.css after checking no remaining HTML pages or external custom references link them. The contents of style-additions.css and tiamat-home-fix.css are already integrated into style.css; style-additions-v1.5.css contains older button-stack/social-card rules not used by supplied current HTML. These can remain in Git history.
+
+Other fixes: stories OG title 14 books, How We Work / Tesseract Journal descriptions, duplicated DOCTYPE, selected mojibake. Sitemap includes article URLs and refreshed modification dates (lastmod is website update date, not article creation date).
+
+CAUTION: This is an HTML/CSS-only patch, not a complete website. Check the live result and linked PDFs after pushing. Do not delete else-library.html until a redirect to stories.html is installed if legacy links exist. The current CSS set has not been rendered across all screen sizes.
